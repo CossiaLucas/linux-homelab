@@ -21,20 +21,31 @@ Servidor Linux principal del Homelab.
 
 ## Objetivos ya alcanzados
 
-* [Instalacion de srv-linux01](./server/srv-linux01/installation/README.md)
+### Instalación
 
-* [Se levantaron nuevos usuarios](.\server\srv-linux01\system\01-usuarios-grupos.md)
+* [Instalacion de srv-linux01](./installation/README.md)
 
-* [Se verificaron permisos](.\server\srv-linux01\system\02-permisos.md)
+### Sistema
 
-* [Se verificaron algunos directorios](.\server\srv-linux01\system\03-directorios.md)
+* [Se levantaron nuevos usuarios](./system/01-usuarios-grupos.md)
+
+* [Se verificaron permisos](./system/02-permisos.md)
+
+* [Se verificaron algunos directorios](./system/03-directorios.md)
+
+### Seguridad
+
+* [Acceso remoto por SSH desde Windows](./security/01-acceso-ssh.md)
+
+* [Autenticación por clave pública y hardening de SSH](./security/02-autenticacion-por-clave-y-hardening.md)
+
+* [Auditoría de registros de autenticación SSH](./security/03-auditoria-de-registros.md)
 
 ## Objetivos futuros
 
 El servidor será utilizado para practicar:
 
 - Networking.
-- SSH.
 - Firewall.
 - Servicios web.
 - Backups.

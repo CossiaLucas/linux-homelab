@@ -33,7 +33,11 @@ Los principales objetivos son:
 
 * Las [Desiciones de arquitectura](./architecture/architecture.md) ya fueron tomadas 
 
-* Actualmente estoy trabajando en levantar el srv-linux01
+* [srv-linux01](./server/srv-linux01/README.md) ya está instalado y en funcionamiento:
+  * Sistema: usuarios y grupos, permisos y directorios.
+  * Seguridad: acceso remoto por SSH, autenticación por clave pública con hardening y auditoría de registros de autenticación.
+
+* Próximos pasos en srv-linux01: networking, firewall y servicios.
 
 ---
 

@@ -40,7 +40,7 @@ Estos fueron algunos valores observados durante esta práctica:
 
 ## 3. Conceptos principales
 
-Revisalos en [docs](../../../docs/05-redes.md)
+Revisalos en [docs](../../../docs/05-autenticacion-ssh.md)
 
 ## 4. Preparación y permisos de la clave pública
 

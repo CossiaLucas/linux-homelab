@@ -2,7 +2,7 @@
 
 Durante la inspeccion de grupos del usuario `lucacoss` recibimos esta respuesta ante el comando `groups`.
 
-![Respuestas de comandos](../../../screenshots/system/img03.png)
+![Respuestas de comandos](../screenshots/system/img03.png)
 
 Vamos a ver los distintos grupos porque es bastante interesante analizarlos y entenderlos para despues ponernos a crear usuarios.
 
