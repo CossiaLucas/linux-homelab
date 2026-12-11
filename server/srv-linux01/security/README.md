@@ -20,6 +20,16 @@ Practicar conceptos básicos de seguridad en servidores Linux:
 
 ---
 
+## Objetivos alcanzados
+
+* [Acceso remoto por SSH desde Windows](./01-acceso-ssh.md)
+
+* [Autenticación por clave pública y hardening de SSH](./02-autenticacion-por-clave-y-hardening.md)
+
+* [Auditoría de registros de autenticación SSH](./03-auditoria-de-registros.md)
+
+---
+
 ## Usuarios
 
 Se deberá evitar utilizar privilegios administrativos innecesariamente.
