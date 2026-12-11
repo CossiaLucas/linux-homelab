@@ -29,6 +29,8 @@ Servidor Linux principal del Homelab.
 
 * [Se verificaron algunos directorios](.\server\srv-linux01\system\03-directorios.md)
 
+* [Seguridad: SSH, autenticación por clave, auditoría de registros y firewall UFW](./security/README.md)
+
 ## Objetivos futuros
 
 El servidor será utilizado para practicar:
