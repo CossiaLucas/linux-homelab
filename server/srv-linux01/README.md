@@ -41,6 +41,8 @@ Servidor Linux principal del Homelab.
 
 * [Auditoría de registros de autenticación SSH](./security/03-auditoria-de-registros.md)
 
+* [Seguridad: SSH, autenticación por clave, auditoría de registros y firewall UFW](./security/README.md)
+
 ## Objetivos futuros
 
 El servidor será utilizado para practicar:
