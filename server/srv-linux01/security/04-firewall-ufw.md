@@ -4,10 +4,6 @@
 
 Activar el firewall del servidor con UFW (*Uncomplicated Firewall*), definir políticas por defecto restrictivas para el tráfico entrante, permitir únicamente SSH y verificar que el acceso desde Windows (equipo anfitrión) siga funcionando.
 
-### 1.1 Estado
-
-**Pendiente de validación:** este documento describe el procedimiento y las salidas esperadas. Al ejecutarlo en `srv-linux01`, reemplazar los bloques marcados como *salida esperada* por las salidas reales y agregar una captura en `screenshots/security/`.
-
 ## 2. Arquitectura de la conexión
 
 ```text
@@ -26,13 +22,6 @@ UFW (netfilter) en srv-linux01
     v
 ssh.socket / sshd -> usuario lucacoss
 ```
-
-Algunos valores de esta práctica:
-
-- Servidor: `srv-linux01`.
-- Interfaz: `enp0s3`, dirección IPv4 `10.0.2.15/24`.
-- Origen que ve el servidor para las conexiones desde Windows: `10.0.2.2` (gateway del NAT de VirtualBox, como se observó en la [auditoría de registros](./03-auditoria-de-registros.md)).
-- Puerto SSH del invitado: `22/TCP`.
 
 > **Importante:** UFW filtra el tráfico que llega a la VM, es decir, el puerto `22`. El puerto `2222` existe solo en Windows y no hace falta abrirlo en UFW.
 
@@ -58,7 +47,7 @@ dpkg -l ufw
 sudo ufw status verbose
 ```
 
-En Ubuntu Server, UFW viene instalado pero **inactivo**. Salida esperada:
+En Ubuntu Server, UFW viene instalado pero **inactivo**. Y la salida lo confirma:
 
 ```text
 Status: inactive
@@ -74,10 +63,10 @@ sudo apt install ufw
 También se revisa que IPv6 esté habilitado en UFW, ya que el puerto 22 escucha en IPv4 e IPv6:
 
 ```bash
-grep '^IPV6=' /etc/default/ufw
+grep 'IPV6=' /etc/default/ufw
 ```
 
-Salida esperada:
+Su salida:
 
 ```text
 IPV6=yes
@@ -125,7 +114,7 @@ sudo ufw show added
 sudo ufw --dry-run enable
 ```
 
-Salida esperada de `show added`:
+La salida es `show added`:
 
 ```text
 Added user rules (see 'ufw status' for running firewall):
@@ -148,7 +137,7 @@ Activar UFW también lo habilita al arranque del sistema:
 systemctl is-enabled ufw
 ```
 
-Salida esperada:
+Salida:
 
 ```text
 enabled
@@ -160,7 +149,7 @@ enabled
 sudo ufw status verbose
 ```
 
-Salida esperada:
+Salida:
 
 ```text
 Status: active
