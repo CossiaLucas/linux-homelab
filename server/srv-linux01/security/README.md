@@ -9,7 +9,8 @@ Documentación relacionada con la seguridad del servidor `srv-linux01`.
 1. [Acceso remoto por SSH desde Windows](./01-acceso-ssh.md)
 2. [Autenticación por clave pública y hardening de SSH](./02-autenticacion-por-clave-y-hardening.md)
 3. [Auditoría de registros de autenticación SSH](./03-auditoria-de-registros.md)
-4. [Firewall con UFW](./04-firewall-ufw.md)
+4. [Firewall con UFW](./04-firewall-ufw.md) (pendiente de validación)
+5. [Detección de intentos fallidos de SSH y PermitRootLogin](./05-intentos-fallidos-ssh.md) (pendiente de validación)
 
 ---
 
