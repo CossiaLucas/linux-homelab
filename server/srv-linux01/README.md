@@ -43,6 +43,14 @@ Servidor Linux principal del Homelab.
 
 * [Seguridad: SSH, autenticación por clave, auditoría de registros y firewall UFW](./security/README.md)
 
+## En curso (pendientes de validación)
+
+* [Firewall con UFW](./security/04-firewall-ufw.md)
+
+* [Detección de intentos fallidos de SSH y PermitRootLogin](./security/05-intentos-fallidos-ssh.md)
+
+* [Configuración de red](./networking/01-configuracion-de-red.md)
+
 ## Objetivos futuros
 
 El servidor será utilizado para practicar:
