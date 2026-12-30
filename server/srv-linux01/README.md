@@ -43,7 +43,7 @@ Servidor Linux principal del Homelab.
 
 * [Seguridad: SSH, autenticación por clave, auditoría de registros y firewall UFW](./security/README.md)
 
-## En curso (pendientes de validación)
+### Firewall, registros y red
 
 * [Firewall con UFW](./security/04-firewall-ufw.md)
 
