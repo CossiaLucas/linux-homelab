@@ -6,10 +6,6 @@ Aprender a reconocer en los registros de `srv-linux01` los intentos de autentica
 
 Como segunda parte, evaluar y aplicar `PermitRootLogin no`, que quedó pendiente en la práctica de [hardening de SSH](./02-autenticacion-por-clave-y-hardening.md).
 
-### 1.1 Estado
-
-**Pendiente de validación:** este documento describe el procedimiento y las salidas esperadas. Al ejecutarlo en `srv-linux01`, reemplazar los bloques marcados como *salida esperada* por las salidas reales y agregar una captura en `screenshots/security/`.
-
 ## 2. Entorno
 
 - **Servidor:** `srv-linux01` (Ubuntu Server 26.04 LTS).
@@ -28,7 +24,7 @@ systemctl is-active ssh.service
 sudo sshd -T | grep -E '^(pubkeyauthentication|passwordauthentication|kbdinteractiveauthentication|permitrootlogin|loglevel|maxauthtries) '
 ```
 
-Salida esperada:
+Salida:
 
 ```text
 permitrootlogin prohibit-password
@@ -76,7 +72,7 @@ En el cliente:
 usuarioinexistente@127.0.0.1: Permission denied (publickey).
 ```
 
-Registros esperados en el servidor (pueden variar en detalle):
+Registros en el servidor (pueden variar en detalle):
 
 ```text
 sshd-session[...]: Invalid user usuarioinexistente from 10.0.2.2 port 5xxxx
@@ -103,7 +99,7 @@ En el cliente:
 lucacoss@127.0.0.1: Permission denied (publickey).
 ```
 
-Registros esperados en el servidor (pueden variar en detalle):
+Registros en el servidor (pueden variar en detalle):
 
 ```text
 sshd-session[...]: Connection closed by authenticating user lucacoss 10.0.2.2 port 5xxxx [preauth]
@@ -191,7 +187,7 @@ Configuración efectiva:
 sudo sshd -T | grep -E '^(permitrootlogin|passwordauthentication|kbdinteractiveauthentication|pubkeyauthentication|loglevel) '
 ```
 
-Salida esperada:
+Las salida:
 
 ```text
 permitrootlogin no

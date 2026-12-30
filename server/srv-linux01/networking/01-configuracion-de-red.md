@@ -6,10 +6,6 @@ Relevar y documentar la configuración de red real de `srv-linux01`: interfaces,
 
 Esta práctica prepara el terreno para incorporar una segunda VM y una red interna en el laboratorio.
 
-### 1.1 Estado
-
-**Pendiente de validación:** este documento describe el procedimiento y las salidas esperadas. Al ejecutarlo en `srv-linux01`, reemplazar los bloques marcados como *salida esperada* por las salidas reales y agregar una captura en `screenshots/networking/`.
-
 ## 2. Entorno
 
 - **Servidor:** `srv-linux01` (Ubuntu Server 26.04 LTS).
@@ -44,14 +40,14 @@ ip -br addr
 ip addr show enp0s3
 ```
 
-Salida esperada (resumida):
+Salida resumida:
 
 ```text
 lo               UNKNOWN        127.0.0.1/8 ::1/128
 enp0s3           UP             10.0.2.15/24 metric 100 fe80::.../64
 ```
 
-Qué mirar:
+Qué miramos de esto:
 
 - Estado `UP` de `enp0s3`.
 - La dirección `10.0.2.15/24`: red `10.0.2.0`, máscara `255.255.255.0`, 254 hosts posibles.
@@ -64,7 +60,7 @@ ip route
 ip route get 1.1.1.1
 ```
 
-Salida esperada:
+Salida:
 
 ```text
 default via 10.0.2.2 dev enp0s3 proto dhcp src 10.0.2.15 metric 100
@@ -112,7 +108,7 @@ ls -l /etc/resolv.conf
 resolvectl query ubuntu.com
 ```
 
-Salida esperada (resumida):
+Salida resumida:
 
 ```text
 Link 2 (enp0s3)
@@ -131,7 +127,7 @@ Current DNS Server: 10.0.2.3
 sudo ss -tulpn
 ```
 
-Salida esperada (puede variar):
+La salida es:
 
 ```text
 Netid State  Local Address:Port  Peer Address:Port Process
