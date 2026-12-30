@@ -35,9 +35,12 @@ Los principales objetivos son:
 
 * [srv-linux01](./server/srv-linux01/README.md) ya está instalado y en funcionamiento:
   * Sistema: usuarios y grupos, permisos y directorios.
-  * Seguridad: acceso remoto por SSH, autenticación por clave pública con hardening y auditoría de registros de autenticación.
+  * Red: interfaces, rutas, DNS y netplan.
+  * Seguridad: acceso remoto por SSH, autenticación por clave pública con hardening, auditoría de registros de autenticación, intentos fallidos y firewall UFW.
 
-* Próximos pasos en srv-linux01: networking, firewall y servicios.
+* [srv-linux02](./server/srv-linux02/README.md) está en curso: guías de instalación, red interna y SSH con UFW por origen, pendientes de validación.
+
+* Próximos pasos en srv-linux01: servicios y backups.
 
 ---
 

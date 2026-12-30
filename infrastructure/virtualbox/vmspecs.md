@@ -36,19 +36,43 @@ Este documento registra las especificaciones de las máquinas virtuales utilizad
 
 ---
 
+## srv-linux02
+
+### Identificación
+
+| Parámetro | Valor |
+|---|---|
+| Hostname | `srv-linux02` |
+| Sistema operativo | Ubuntu Server 26.04 LTS |
+| Arquitectura | amd64 |
+| Virtualizador | VirtualBox |
+
+### Recursos
+
+| Recurso | Valor |
+|---|---|
+| CPU | 2 vCPU |
+| RAM | 2 GB |
+| Disco | 25 GB |
+
+### Red
+
+| Parámetro | Valor |
+|---|---|
+| Adaptador 1 | NAT, SSH en `127.0.0.1:2223` |
+| Adaptador 2 | Red interna `homelab`, `10.10.10.12/24` |
+
+### Estado
+
+**En curso, pendiente de validación** ([guías](../../server/srv-linux02/README.md))
+
+---
+
 ## Futuras máquinas
 
 Las siguientes máquinas no están implementadas actualmente.
 
 Podrán incorporarse cuando las prácticas del laboratorio lo requieran.
-
-### srv-linux02
-
-Posible función:
-
-- Servicios.
-- Docker.
-- Infraestructura.
 
 ### srv-linux03
 

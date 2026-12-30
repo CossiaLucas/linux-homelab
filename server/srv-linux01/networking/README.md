@@ -6,7 +6,7 @@ Documentación relacionada con la configuración y diagnóstico de red de `srv-l
 
 ## Prácticas documentadas
 
-1. [Configuración de red de srv-linux01](./01-configuracion-de-red.md) (pendiente de validación)
+1. [Configuración de red de srv-linux01](./01-configuracion-de-red.md)
 
 ---
 
