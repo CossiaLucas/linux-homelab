@@ -37,6 +37,8 @@ Los principales objetivos son:
   * Sistema: usuarios y grupos, permisos y directorios.
   * Seguridad: acceso remoto por SSH, autenticación por clave pública con hardening y auditoría de registros de autenticación.
 
+* [srv-linux02](./server/srv-linux02/README.md) está en curso: guías de instalación, red interna y SSH con UFW por origen, pendientes de validación.
+
 * Próximos pasos en srv-linux01: networking, firewall y servicios.
 
 ---

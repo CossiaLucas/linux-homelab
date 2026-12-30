@@ -45,3 +45,7 @@ La primera versión del laboratorio esta compuesta por una única máquina virtu
 # 3. Arquitectura futura
 
 En las siguientes versiones se dispondran de mas servidores que se complementaran entre ellos
+
+## 3.1 Segundo servidor y red interna (en curso)
+
+`srv-linux02` se conecta con `srv-linux01` por una red interna de VirtualBox. El diagrama y el direccionamiento están en [Red interna](../server/srv-linux02/networking/01-red-interna.md#2-diseño).

@@ -79,3 +79,22 @@ Linux
 → Monitoring
 → Ansible
 ```
+
+---
+
+## ADR-006 — Red interna entre servidores
+
+### Decisión
+
+Conectar los servidores con un segundo adaptador en modo **red interna** de VirtualBox (`homelab`, `10.10.10.0/24`, IPs estáticas) y mantener NAT en el primero.
+
+### Motivo
+
+- La red interna solo es visible para las VMs conectadas a ella. Ni el anfitrión ni la red local pueden entrar.
+- NAT sigue dando salida a Internet y acceso SSH desde el anfitrión, sin cambiar lo que ya funciona.
+
+### Alternativas consideradas
+
+- **Red NAT:** une las VMs y les da Internet con un solo adaptador, pero mezcla ambos tráficos en la misma interfaz.
+- **Solo-anfitrión:** permitiría acceder desde el anfitrión sin redirigir puertos, a cambio de exponerle la red de los servidores.
+- **Puente (bridge):** expondría los servidores a la red de casa.
